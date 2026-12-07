@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="cyber-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#00E5FF" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Background Rounded Hexagon / Card -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#070B14" stroke="url(#cyber-grad)" stroke-width="2.5"/>
+  
+  <!-- Neural Nodes & Lines -->
+  <g opacity="0.35" stroke="#00E5FF" stroke-width="1">
+    <line x1="14" y1="18" x2="32" y2="10" />
+    <line x1="50" y1="18" x2="32" y2="10" />
+    <line x1="14" y1="46" x2="32" y2="54" />
+    <line x1="50" y1="46" x2="32" y2="54" />
+    <circle cx="14" cy="18" r="2.5" fill="#00E5FF"/>
+    <circle cx="50" cy="18" r="2.5" fill="#6366F1"/>
+    <circle cx="32" cy="10" r="2.5" fill="#00E5FF"/>
+    <circle cx="14" cy="46" r="2.5" fill="#6366F1"/>
+    <circle cx="50" cy="46" r="2.5" fill="#00E5FF"/>
+    <circle cx="32" cy="54" r="2.5" fill="#6366F1"/>
+  </g>
+  
+  <!-- JS Monogram -->
+  <text x="32" y="41" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="url(#cyber-grad)" text-anchor="middle" letter-spacing="-0.5" filter="url(#glow)">JS</text>
+</svg>

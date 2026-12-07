@@ -1,0 +1,5 @@
+# robots.txt for Juber Shaikh Portfolio
+User-agent: *
+Allow: /
+
+Sitemap: https://jubers-ai.github.io/sitemap.xml

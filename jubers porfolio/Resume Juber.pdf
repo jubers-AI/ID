@@ -1,0 +1,122 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 7230 >>
+stream
+BT /F2 24 Tf 0.000 0.000 0.000 rg 42.00 791.89 Td (Juber Shaikh) Tj ET
+BT /F1 9 Tf 0.100 0.100 0.100 rg 318.00 803.89 Td (9 0 2 2 5 0 0 5 3 1  |) Tj ET
+BT /F1 9 Tf 0.100 0.200 0.700 rg 425.00 803.89 Td (jubers.0531@gmail.com  |) Tj ET
+BT /F1 9 Tf 0.100 0.200 0.700 rg 318.00 791.89 Td (github.com/jubers-AI  |) Tj ET
+BT /F1 9 Tf 0.100 0.200 0.700 rg 425.00 791.89 Td (linkedin.com/in/jubers  |) Tj ET
+BT /F2 10.5 Tf 0.000 0.000 0.000 rg 42.00 765.89 Td (TECHNICAL SKILLS) Tj ET
+0.000 0.000 0.000 RG 0.6 w 42.00 762.89 m 553.00 762.89 l S
+BT /F2 9.5 Tf 0.000 0.000 0.000 rg 50.00 751.89 Td (Languages:) Tj ET
+BT /F1 9.5 Tf 0.000 0.000 0.000 rg 114.00 751.89 Td (Java, Python, C/C++, SQL \(Postgres\), Flutter, HTML/CSS, R) Tj ET
+BT /F2 9.5 Tf 0.000 0.000 0.000 rg 50.00 739.89 Td (Frameworks:) Tj ET
+BT /F1 9.5 Tf 0.000 0.000 0.000 rg 119.00 739.89 Td (React, Node.js, Flask, JUnit, WordPress, Material-UI, FastAPI) Tj ET
+BT /F2 9.5 Tf 0.000 0.000 0.000 rg 50.00 727.89 Td (Developer Tools:) Tj ET
+BT /F1 9.5 Tf 0.000 0.000 0.000 rg 134.00 727.89 Td (Git, MS Office \(Word, PowerPoint\), VS Code, Visual Studio, PyCharm, IntelliJ, Eclipse) Tj ET
+BT /F2 9.5 Tf 0.000 0.000 0.000 rg 50.00 715.89 Td (Libraries:) Tj ET
+BT /F1 9.5 Tf 0.000 0.000 0.000 rg 98.00 715.89 Td (pandas, NumPy, Matplotlib) Tj ET
+BT /F2 10.5 Tf 0.000 0.000 0.000 rg 42.00 697.89 Td (EXPERIENCE) Tj ET
+0.000 0.000 0.000 RG 0.6 w 42.00 694.89 m 553.00 694.89 l S
+BT /F2 10 Tf 0.000 0.000 0.000 rg 50.00 683.89 Td (Internship) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 448.00 683.89 Td (May 2025 - Aug. 2025) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 50.00 672.89 Td (Domain Computer) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 498.00 672.89 Td (Kolhapur,) Tj ET
+BT /F1 8 Tf 0.000 0.000 0.000 rg 58.00 660.89 Td (*) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 660.89 Td (Developed a Number Plate Detection System using Python and OpenCV to accurately extract vehicle data from) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 650.39 Td (images.) Tj ET
+BT /F1 8 Tf 0.000 0.000 0.000 rg 58.00 639.39 Td (*) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 639.39 Td (Built data analytics pipelines using Pandas and NumPy to clean, process, and structure raw vehicle records.) Tj ET
+BT /F1 8 Tf 0.000 0.000 0.000 rg 58.00 628.39 Td (*) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 628.39 Td (Utilized Seaborn and Scikit-learn to perform exploratory data analysis \(EDA\) and visualize key vehicle traffic trends) Tj ET
+BT /F2 10.5 Tf 0.000 0.000 0.000 rg 42.00 610.39 Td (PROJECTS) Tj ET
+0.000 0.000 0.000 RG 0.6 w 42.00 607.39 m 553.00 607.39 l S
+BT /F2 10 Tf 0.000 0.000 0.000 rg 50.00 596.39 Td (AI assistant) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 110.00 596.39 Td (|  Python, Flask, Flutter, Firebase) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 455.00 596.39 Td (June 2025 - Present) Tj ET
+BT /F1 8 Tf 0.000 0.000 0.000 rg 58.00 585.39 Td (*) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 585.39 Td (Developed a supportive personal assistant using with Python serving a REST API with Flutter as the frontend) Tj ET
+BT /F1 8 Tf 0.000 0.000 0.000 rg 58.00 574.39 Td (*) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 574.39 Td (Implemented GitHub OAuth to get data from user's repositories) Tj ET
+BT /F1 8 Tf 0.000 0.000 0.000 rg 58.00 563.39 Td (*) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 563.39 Td (Visualized GitHub data to show collaboration) Tj ET
+BT /F1 8 Tf 0.000 0.000 0.000 rg 58.00 552.39 Td (*) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 552.39 Td (Use LLMs, NLP to train AI model) Tj ET
+BT /F2 10 Tf 0.000 0.000 0.000 rg 50.00 537.39 Td (USCA) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 84.00 537.39 Td (|  Firebase API, Python, Flutter, Git) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 443.00 537.39 Td (May 2025 - March 2026) Tj ET
+BT /F1 8 Tf 0.000 0.000 0.000 rg 58.00 526.39 Td (*) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 526.39 Td (Developed Safe Seva, an AI-powered mobile cybersecurity assistant built with Flutter and FastAPI, integrating) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 515.89 Td (XGBoost and TensorFlow models for real-time threat detection with explainability via SHAP and LIME.) Tj ET
+BT /F1 8 Tf 0.000 0.000 0.000 rg 58.00 504.89 Td (*) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 504.89 Td (Implemented a privacy suite featuring AES-256 encrypted password manager, VPN integration, and tracker) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 68.00 494.39 Td (blocker to ensure end-to-end user data protection on mobile devices.) Tj ET
+BT /F2 10.5 Tf 0.000 0.000 0.000 rg 42.00 476.39 Td (EDUCATION) Tj ET
+0.000 0.000 0.000 RG 0.6 w 42.00 473.39 m 553.00 473.39 l S
+BT /F2 9.5 Tf 0.000 0.000 0.000 rg 50.00 462.39 Td (Rajarshi Chhatrapati Shahu Public School) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 491.00 462.39 Td (Bhogawati,) Tj ET
+BT /F3 9 Tf 0.000 0.000 0.000 rg 50.00 451.39 Td (Secondary School Certificate \(SSC\)) Tj ET
+BT /F3 9 Tf 0.000 0.000 0.000 rg 448.00 451.39 Td (Aug. 2013 - March 2023) Tj ET
+BT /F2 9.5 Tf 0.000 0.000 0.000 rg 50.00 438.39 Td (Ashokrao Mane Polytechnic) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 509.00 438.39 Td (Vathar,) Tj ET
+BT /F3 9 Tf 0.000 0.000 0.000 rg 50.00 427.39 Td (Diploma in Computer Engineering) Tj ET
+BT /F3 9 Tf 0.000 0.000 0.000 rg 453.00 427.39 Td (Aug. 2023 - May 2026) Tj ET
+BT /F2 9.5 Tf 0.000 0.000 0.000 rg 50.00 414.39 Td (Lovely Professional University) Tj ET
+BT /F3 9.5 Tf 0.000 0.000 0.000 rg 507.00 414.39 Td (Punjab,) Tj ET
+BT /F3 9 Tf 0.000 0.000 0.000 rg 50.00 403.39 Td (B.Tech) Tj ET
+BT /F3 9 Tf 0.000 0.000 0.000 rg 453.00 403.39 Td (Aug. 2026 - May 2029) Tj ET
+BT /F2 10.5 Tf 0.000 0.000 0.000 rg 42.00 385.39 Td (SOFT SKILLS) Tj ET
+0.000 0.000 0.000 RG 0.6 w 42.00 382.39 m 553.00 382.39 l S
+BT /F2 9.2 Tf 0.000 0.000 0.000 rg 50.00 371.39 Td (Interpersonal:) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 124.00 371.39 Td (Presentation, Communication, Teamwork & Collaboration) Tj ET
+BT /F2 9.2 Tf 0.000 0.000 0.000 rg 50.00 360.39 Td (Execution:) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 107.00 360.39 Td (Problem Solving, Technical Documentation, Time Management) Tj ET
+BT /F2 10.5 Tf 0.000 0.000 0.000 rg 42.00 342.39 Td (ACHIEVEMENTS & CERTIFICATIONS) Tj ET
+0.000 0.000 0.000 RG 0.6 w 42.00 339.39 m 553.00 339.39 l S
+BT /F2 9.2 Tf 0.000 0.000 0.000 rg 50.00 328.39 Td (Campus Placement:) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 152.00 328.39 Td (Secured a 7 LPA job offer during on-campus placement, clearing rigorous technical) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 50.00 317.89 Td (and behavioral rounds) Tj ET
+BT /F2 9.2 Tf 0.000 0.000 0.000 rg 50.00 306.89 Td (Project Leadership:) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 146.00 306.89 Td (Served as Team Leader for college projects, managing task delegation and delivering all) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 50.00 296.39 Td (milestones on schedule.) Tj ET
+BT /F2 9.2 Tf 0.000 0.000 0.000 rg 50.00 285.39 Td (Technical Certification:) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 162.00 285.39 Td (Earned the AWS Certified Cloud Practitioner credential, validating foundational cloud) Tj ET
+BT /F1 9.2 Tf 0.000 0.000 0.000 rg 50.00 274.89 Td (architecture skills.) Tj ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000273 00000 n 
+0000007555 00000 n 
+0000007654 00000 n 
+0000007752 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+7852
+%%EOF

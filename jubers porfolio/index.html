@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Juber Shaikh — AI & Machine Learning Engineer, B.Tech AI & ML scholar. Specializing in Computer Vision, Deep Learning, Explainable AI (SHAP/LIME), and Scalable AI Systems.">
+  <meta name="keywords"
+    content="Juber Shaikh, AI Engineer, Machine Learning Engineer, Computer Vision, Deep Learning, Safe Seva, ANPR, OpenCV, TensorFlow, PyTorch, B.Tech AI & ML, Kolhapur">
+  <meta name="author" content="Juber Shaikh">
+
+  <!-- Favicon & Mobile Icons -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="assets/images/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#070B14">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Juber Shaikh | AI & Machine Learning Engineer">
+  <meta property="og:description"
+    content="Minimal, elegant portfolio showcasing production AI systems, Computer Vision pipelines, and Explainable AI architectures.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/og-preview.svg">
+  <meta property="og:url" content="https://jubers-ai.github.io/">
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Juber Shaikh | AI & Machine Learning Engineer">
+  <meta name="twitter:description"
+    content="Portfolio of Juber Shaikh — AI & ML Engineer specializing in Computer Vision, Deep Learning & Explainable AI.">
+  <meta name="twitter:image" content="assets/images/og-preview.svg">
+
+  <title>Juber Shaikh | AI & Machine Learning Engineer</title>
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- Background Canvas Animation -->
+  <canvas id="canvas-bg"></canvas>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-glow glow-top-right"></div>
+  <div class="ambient-glow glow-bottom-left"></div>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" id="nav-brand-link">
+        <span class="logo-badge">JS</span>
+        <span>Juber<span class="gradient-text">.AI</span></span>
+      </a>
+
+      <!-- Desktop & Mobile Navigation Links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#demo" class="nav-link" id="nav-demo">AI Demo</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" id="nav-experience">Experience</a></li>
+        <li><a href="#certifications" class="nav-link" id="nav-certifications">Achievements</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Theme Switcher -->
+        <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle Dark/Light Theme">
+          <span id="theme-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </span>
+        </button>
+
+        <!-- Resume Download CTA -->
+        <a href="Resume_Juber.pdf" download="Resume_Juber_Shaikh.pdf" target="_blank"
+          class="btn btn-outline btn-sm resume-btn-nav" id="nav-resume-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Resume
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-grid">
+      <!-- Left Column: Content -->
+      <div class="hero-content reveal">
+        <div class="hero-greeting">
+          <span class="pulse-dot"></span>
+          <span>Available for AI & ML Opportunities</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Juber Shaikh</span>
+        </h1>
+
+        <div class="hero-role-wrapper">
+          <span>Focused on</span>
+          <span class="gradient-text" id="typed-role">AI & Machine Learning</span>
+          <span class="typed-cursor">|</span>
+        </div>
+
+        <p class="hero-description">
+          B.Tech scholar in <strong>Artificial Intelligence & Machine Learning</strong>. I design and build
+          production-ready deep learning models, explainable cybersecurity AI architectures, and automated computer
+          vision pipelines.
+        </p>
+
+        <!-- Highlights & Badges -->
+        <div class="hero-badges">
+          <div class="hero-badge highlight">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+              </path>
+            </svg>
+            <span><strong>7 LPA</strong> Placement Secured</span>
+          </div>
+          <div class="hero-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+            <span>AWS Certified Cloud Practitioner</span>
+          </div>
+          <div class="hero-badge">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+            <span>B.Tech in AI & ML</span>
+          </div>
+        </div>
+
+        <!-- Call to Action Buttons -->
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" id="hero-cta-projects">
+            <span>Explore Projects</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+          <a href="#demo" class="btn btn-secondary" id="hero-cta-demo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            <span>Live AI Demo</span>
+          </a>
+          <a href="#contact" class="btn btn-outline" id="hero-cta-contact">Get in Touch</a>
+        </div>
+      </div>
+
+      <!-- Right Column: Clean 3D AI Profile Card -->
+      <div class="hero-visual reveal">
+        <!-- 3D Interactive Profile View -->
+        <div class="profile-card-3d" id="profile-card-3d">
+          <div class="profile-card-inner" id="profile-card-inner">
+            <div class="card-glare" id="card-glare"></div>
+
+            <div class="profile-image-container">
+              <!-- Juber's Profile Image -->
+              <img src="assets/images/juber-profile.jpg" alt="Juber Shaikh - AI & Machine Learning Engineer"
+                class="profile-img" id="profile-photo">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- ==========================================================================
+       ABOUT ME SECTION
+       ========================================================================== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+          <span>Background</span>
+        </div>
+        <h2 class="section-title">Engineering Intelligence from the Ground Up</h2>
+        <p class="section-subtitle">Bridging mathematical machine learning principles with production-ready software
+          engineering.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: Narrative & Key Stats -->
+        <div class="about-bio reveal">
+          <p class="about-bio-text">
+            I am currently pursuing my <strong>B.Tech in Artificial Intelligence & Machine Learning</strong>, with a
+            solid foundational background in <strong>Computer Engineering (Diploma)</strong>. My engineering journey is
+            driven by a deep fascination with how neural systems and statistical models solve mission-critical
+            real-world problems.
+          </p>
+          <p class="about-bio-text">
+            From implementing <strong>Automatic Number Plate Recognition (ANPR)</strong> and EDA pipelines during my
+            machine learning internship at <strong>Domain Computer</strong>, to building <strong>Safe Seva</strong> — an
+            explainable cybersecurity assistant with SHAP & LIME transparency — I focus on creating AI that is not just
+            accurate, but transparent, secure, and blazingly fast.
+          </p>
+
+          <!-- 4 Quick Stats -->
+          <div class="about-highlights-list">
+            <div class="about-stat-box">
+              <div class="about-stat-number">7 LPA</div>
+              <div class="about-stat-text">Campus Placement Offer</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-number">AWS</div>
+              <div class="about-stat-text">Certified Cloud Practitioner</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-number">4+</div>
+              <div class="about-stat-text">AI/ML Production Projects</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="about-stat-number">100%</div>
+              <div class="about-stat-text">Delivery on Milestones</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: 4 Engineering Pillars -->
+        <div class="about-pillars-grid reveal">
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">Machine Learning & Neural Architectures</h3>
+              <p class="pillar-desc">Designing and fine-tuning models with TensorFlow, PyTorch, and Scikit-Learn.
+                Structuring end-to-end training and validation workflows.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">Computer Vision & Optical Recognition</h3>
+              <p class="pillar-desc">Real-time object detection, OCR license plate segmentation, contour filtering, and
+                image processing with OpenCV and CNNs.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">Explainable AI (XAI) & Security</h3>
+              <p class="pillar-desc">De-blackboxing AI predictions using SHAP (Shapley Additive exPlanations) and LIME
+                to guarantee model interpretability in cybersecurity.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h3 class="pillar-title">Full-Stack AI & Cloud APIs</h3>
+              <p class="pillar-desc">Deploying resilient REST APIs via FastAPI and Flask, building sleek Flutter mobile
+                clients, and integrating AWS & Firebase services.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       INTERACTIVE AI / SHAP PLAYGROUND SECTION
+       ========================================================================== -->
+  <section class="demo-section" id="demo">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+          <span>Live Feature Demo</span>
+        </div>
+        <h2 class="section-title">Interactive AI Threat & Explainability Engine</h2>
+        <p class="section-subtitle">A live simulation of the XGBoost + SHAP inference pipeline built for the
+          <strong>Safe Seva</strong> cybersecurity platform. Adjust telemetry to inspect real-time feature attribution.
+        </p>
+      </div>
+
+      <!-- Demo Container -->
+      <div class="demo-card-container reveal">
+        <div class="demo-top-bar">
+          <div class="demo-badge-info">
+            <span class="pulse-dot"></span>
+            <span>Live Inference Engine: XGBoost + SHAP TreeExplainer</span>
+          </div>
+
+          <!-- Presets -->
+          <div class="demo-model-selector">
+            <button class="demo-preset-btn active" data-preset="clean" id="preset-clean">Clean App</button>
+            <button class="demo-preset-btn" data-preset="spyware" id="preset-spyware">Suspicious Spyware</button>
+            <button class="demo-preset-btn" data-preset="ransomware" id="preset-ransomware">Critical Ransomware</button>
+          </div>
+        </div>
+
+        <div class="demo-grid">
+          <!-- Left: Telemetry Sliders -->
+          <div class="demo-controls-panel">
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>Anomalous Network Rate</span>
+                <span class="control-value" id="val-traffic">120 pkt/s</span>
+              </div>
+              <input type="range" class="custom-slider" id="slider-traffic" min="0" max="1000" value="120">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>Privileged Syscalls / sec</span>
+                <span class="control-value" id="val-syscalls">4 calls</span>
+              </div>
+              <input type="range" class="custom-slider" id="slider-syscalls" min="0" max="50" value="4">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>Binary Entropy & Obfuscation</span>
+                <span class="control-value" id="val-entropy">2.1</span>
+              </div>
+              <input type="range" class="custom-slider" id="slider-entropy" min="0" max="10" step="0.1" value="2.1">
+            </div>
+
+            <div class="control-group">
+              <div class="control-label-row">
+                <span>Host / SSL Domain Reputation</span>
+                <span class="control-value" id="val-reputation">95/100</span>
+              </div>
+              <input type="range" class="custom-slider" id="slider-reputation" min="0" max="100" value="95">
+            </div>
+          </div>
+
+          <!-- Right: Live AI Score & SHAP Attribution -->
+          <div class="demo-results-panel">
+            <div class="risk-meter-wrapper">
+              <div class="risk-score-display" id="risk-score-val" style="color: var(--accent-emerald);">8%</div>
+              <div class="risk-status-tag status-safe" id="risk-status-tag">● Low Threat (Safe)</div>
+            </div>
+
+            <!-- SHAP Bars -->
+            <div class="shap-container">
+              <div class="shap-title">
+                <span>SHAP Feature Contribution</span>
+                <span class="code-font" style="font-size:0.75rem;">Explainable AI</span>
+              </div>
+
+              <div class="shap-bar-item">
+                <div class="shap-label-row">
+                  <span>Privileged Syscalls</span>
+                  <span id="shap-syscalls-val" class="code-font">+12% impact</span>
+                </div>
+                <div class="shap-bar-bg">
+                  <div class="shap-bar-fill" id="shap-syscalls" style="width: 12%; background: var(--accent-blue);">
+                  </div>
+                </div>
+              </div>
+
+              <div class="shap-bar-item">
+                <div class="shap-label-row">
+                  <span>Network Anomaly</span>
+                  <span id="shap-traffic-val" class="code-font">+8% impact</span>
+                </div>
+                <div class="shap-bar-bg">
+                  <div class="shap-bar-fill" id="shap-traffic" style="width: 8%; background: var(--accent-blue);"></div>
+                </div>
+              </div>
+
+              <div class="shap-bar-item">
+                <div class="shap-label-row">
+                  <span>Entropy / Packing</span>
+                  <span id="shap-entropy-val" class="code-font">+14% impact</span>
+                </div>
+                <div class="shap-bar-bg">
+                  <div class="shap-bar-fill" id="shap-entropy" style="width: 14%; background: var(--accent-blue);">
+                  </div>
+                </div>
+              </div>
+
+              <div class="shap-bar-item">
+                <div class="shap-label-row">
+                  <span>Domain Reputation</span>
+                  <span id="shap-reputation-val" class="code-font">-45% impact</span>
+                </div>
+                <div class="shap-bar-bg">
+                  <div class="shap-bar-fill" id="shap-reputation"
+                    style="width: 45%; background: var(--accent-emerald);"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROJECTS SHOWCASE SECTION
+       ========================================================================== -->
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span>Portfolio</span>
+        </div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Real-world AI systems engineered with deep learning, computer vision, and
+          explainable architectures.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+        <button class="filter-btn" data-filter="security" id="filter-security">AI Security & ML</button>
+        <button class="filter-btn" data-filter="vision" id="filter-vision">Computer Vision</button>
+        <button class="filter-btn" data-filter="llm" id="filter-llm">LLMs & Agents</button>
+      </div>
+
+      <!-- Project Cards Grid -->
+      <div class="projects-grid">
+        <!-- Project 1: Safe Seva -->
+        <div class="project-card reveal" data-category="security">
+          <div class="project-img-wrapper">
+            <div class="project-card-banner">
+              <div class="project-banner-icon">🛡️</div>
+              <div class="project-banner-title">Safe Seva Intelligence</div>
+            </div>
+            <span class="project-category-badge">AI Security</span>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Safe Seva (USCA) — AI Cybersecurity Assistant</h3>
+            <p class="project-description">
+              AI-powered mobile cybersecurity suite built with Flutter and FastAPI. Integrates XGBoost and TensorFlow
+              models for real-time threat detection with SHAP and LIME explainability, paired with AES-256 encrypted
+              vault and VPN integration.
+            </p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">XGBoost</span>
+              <span class="tech-tag">TensorFlow</span>
+              <span class="tech-tag">SHAP & LIME</span>
+              <span class="tech-tag">AES-256</span>
+            </div>
+            <div class="project-footer">
+              <button class="project-link" data-modal-target="safeseva">
+                <span>View Architecture</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+              <div class="project-links">
+                <a href="https://github.com/jubers-AI" target="_blank" class="project-link" title="GitHub Repository">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: ANPR & Traffic Intelligence -->
+        <div class="project-card reveal" data-category="vision">
+          <div class="project-img-wrapper">
+            <div class="project-card-banner">
+              <div class="project-banner-icon">🚗</div>
+              <div class="project-banner-title">ANPR Vision Engine</div>
+            </div>
+            <span class="project-category-badge">Computer Vision</span>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">ANPR & Vehicle Data Analytics Pipeline</h3>
+            <p class="project-description">
+              Developed during internship at Domain Computer. Features OpenCV contour segmentation and OCR to
+              automatically extract vehicle plate characters, coupled with Pandas, NumPy, and Seaborn for exploratory
+              data analysis of traffic density.
+            </p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">OpenCV</span>
+              <span class="tech-tag">Scikit-Learn</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Seaborn</span>
+            </div>
+            <div class="project-footer">
+              <button class="project-link" data-modal-target="anpr">
+                <span>View Architecture</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+              <div class="project-links">
+                <a href="https://github.com/jubers-AI" target="_blank" class="project-link" title="GitHub Repository">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: AI Assistant & DevCompanion -->
+        <div class="project-card reveal" data-category="llm">
+          <div class="project-img-wrapper">
+            <div class="project-card-banner">
+              <div class="project-banner-icon">🤖</div>
+              <div class="project-banner-title">DevCompanion AI</div>
+            </div>
+            <span class="project-category-badge">LLMs & NLP</span>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">DevCompanion — Intelligent Assistant & GitHub Hub</h3>
+            <p class="project-description">
+              Intelligent developer assistant with a Python Flask REST API backend and cross-platform Flutter frontend.
+              Integrates GitHub OAuth to fetch repositories, visualize collaborative team velocity, and run LLM/NLP
+              workflows for code summarization.
+            </p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">LLMs & NLP</span>
+              <span class="tech-tag">Firebase</span>
+              <span class="tech-tag">GitHub API</span>
+            </div>
+            <div class="project-footer">
+              <button class="project-link" data-modal-target="aiassistant">
+                <span>View Architecture</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+              <div class="project-links">
+                <a href="https://github.com/jubers-AI" target="_blank" class="project-link" title="GitHub Repository">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TECHNICAL SKILLS SECTION
+       ========================================================================== -->
+  <section class="skills-section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="4 7 4 4 20 4 20 7"></polyline>
+            <line x1="9" y1="20" x2="15" y2="20"></line>
+            <line x1="12" y1="4" x2="12" y2="20"></line>
+          </svg>
+          <span>Capabilities</span>
+        </div>
+        <h2 class="section-title">Technical Skills Matrix</h2>
+        <p class="section-subtitle">A comprehensive toolkit spanning deep learning frameworks, software architecture,
+          backend engineering, and cloud deployment.</p>
+      </div>
+
+      <!-- Skill Tabs -->
+      <div class="skills-tabs reveal">
+        <button class="skill-tab-btn active" data-skill-type="all">All Skills</button>
+        <button class="skill-tab-btn" data-skill-type="ai">AI / ML & Data</button>
+        <button class="skill-tab-btn" data-skill-type="languages">Languages</button>
+        <button class="skill-tab-btn" data-skill-type="backend">Backend & Frameworks</button>
+        <button class="skill-tab-btn" data-skill-type="tools">Cloud & Developer Tools</button>
+      </div>
+
+      <!-- Skills Grid -->
+      <div class="skills-grid">
+        <!-- AI/ML -->
+        <div class="skill-card reveal" data-skill-group="ai">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">🧠</div>
+            <div>
+              <div class="skill-name">Python & ML Stack</div>
+              <div class="skill-level-text">TensorFlow, PyTorch, Scikit-Learn</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="94%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="ai">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">👁️</div>
+            <div>
+              <div class="skill-name">Computer Vision</div>
+              <div class="skill-level-text">OpenCV, ANPR, CNNs, Image Processing</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="90%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="ai">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">🔍</div>
+            <div>
+              <div class="skill-name">Explainable AI (XAI)</div>
+              <div class="skill-level-text">SHAP, LIME, XGBoost Interpretability</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="88%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="ai">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">📊</div>
+            <div>
+              <div class="skill-name">Data Analytics & EDA</div>
+              <div class="skill-level-text">Pandas, NumPy, Seaborn, Matplotlib</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="92%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="ai">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">💬</div>
+            <div>
+              <div class="skill-name">NLP & LLM Integrations</div>
+              <div class="skill-level-text">Prompt Engineering, API Workers, RAG</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="85%"></div>
+          </div>
+        </div>
+
+        <!-- Languages -->
+        <div class="skill-card reveal" data-skill-group="languages">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">🐍</div>
+            <div>
+              <div class="skill-name">Python</div>
+              <div class="skill-level-text">Advanced OOP, AsyncIO, Data Structures</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="95%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="languages">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">☕</div>
+            <div>
+              <div class="skill-name">Java</div>
+              <div class="skill-level-text">Core Java, OOPs, JUnit Testing</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="85%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="languages">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">⚡</div>
+            <div>
+              <div class="skill-name">C / C++</div>
+              <div class="skill-level-text">Memory Management, Systems, Algorithms</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="82%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="languages">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">🗄️</div>
+            <div>
+              <div class="skill-name">SQL (PostgreSQL)</div>
+              <div class="skill-level-text">Complex Queries, Schema Design, Indexing</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="88%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="languages">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">🎯</div>
+            <div>
+              <div class="skill-name">Dart & Flutter</div>
+              <div class="skill-level-text">Cross-platform UI, State Management</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="90%"></div>
+          </div>
+        </div>
+
+        <!-- Backend & Frameworks -->
+        <div class="skill-card reveal" data-skill-group="backend">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">🚀</div>
+            <div>
+              <div class="skill-name">FastAPI & Flask</div>
+              <div class="skill-level-text">Asynchronous REST APIs, Microservices</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="92%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="backend">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">⚛️</div>
+            <div>
+              <div class="skill-name">React & Node.js</div>
+              <div class="skill-level-text">Interactive Frontends, REST Integration</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="80%"></div>
+          </div>
+        </div>
+
+        <!-- Tools & Cloud -->
+        <div class="skill-card reveal" data-skill-group="tools">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">☁️</div>
+            <div>
+              <div class="skill-name">AWS Cloud</div>
+              <div class="skill-level-text">Certified Cloud Practitioner, S3, EC2, IAM</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="85%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="tools">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">🔥</div>
+            <div>
+              <div class="skill-name">Firebase</div>
+              <div class="skill-level-text">Auth, Cloud Firestore, Realtime DB</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="88%"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill-group="tools">
+          <div class="skill-card-header">
+            <div class="skill-icon-wrap">🐙</div>
+            <div>
+              <div class="skill-name">Git & GitHub</div>
+              <div class="skill-level-text">Version Control, CI/CD, Team Workflows</div>
+            </div>
+          </div>
+          <div class="skill-progress-bar">
+            <div class="skill-progress-fill" data-progress="92%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       EXPERIENCE & EDUCATION TIMELINE SECTION
+       ========================================================================== -->
+  <section class="experience-section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <span>Chronology</span>
+        </div>
+        <h2 class="section-title">Experience & Education</h2>
+        <p class="section-subtitle">Academic journey and hands-on industrial machine learning experience.</p>
+      </div>
+
+      <div class="timeline-wrapper">
+        <div class="timeline-line"></div>
+
+        <!-- 1. B.Tech in AI & ML -->
+        <div class="timeline-item reveal">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <div class="timeline-badge-row">
+              <span class="timeline-period">Aug. 2026 – May 2029</span>
+              <span class="timeline-type-tag">Degree</span>
+            </div>
+            <h3 class="timeline-role">B.Tech in Artificial Intelligence & Machine Learning</h3>
+            <div class="timeline-institution">Lovely Professional University • Punjab</div>
+            <ul class="timeline-points">
+              <li>Advanced specialization in Deep Learning, Computer Vision, Natural Language Processing, and
+                Reinforcement Learning.</li>
+              <li>Conducting research and hands-on implementation in Explainable AI (XAI) models for autonomous threat
+                detection.</li>
+              <li>Leading student AI project teams and developing scalable end-to-end intelligent systems.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2. Domain Computer Internship -->
+        <div class="timeline-item reveal">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <div class="timeline-badge-row">
+              <span class="timeline-period">May 2025 – August 2025</span>
+              <span class="timeline-type-tag">Internship</span>
+            </div>
+            <h3 class="timeline-role">Machine Learning & Computer Vision Intern</h3>
+            <div class="timeline-institution">Domain Computer • Kolhapur, Maharashtra</div>
+            <ul class="timeline-points">
+              <li>Developed a Number Plate Detection (ANPR) System using Python and OpenCV to extract vehicle data
+                accurately from live camera feeds.</li>
+              <li>Built robust data analytics pipelines using Pandas and NumPy to clean, process, and structure large
+                volumes of raw vehicle logs.</li>
+              <li>Utilized Seaborn and Scikit-learn to perform comprehensive exploratory data analysis (EDA) and
+                visualize key vehicular traffic trends.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3. Ashokrao Mane Polytechnic -->
+        <div class="timeline-item reveal">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <div class="timeline-badge-row">
+              <span class="timeline-period">August 2023 – May 2026</span>
+              <span class="timeline-type-tag">Diploma</span>
+            </div>
+            <h3 class="timeline-role">Diploma in Computer Engineering</h3>
+            <div class="timeline-institution">Ashokrao Mane Polytechnic • Vathar, Maharashtra</div>
+            <ul class="timeline-points">
+              <li>Strong foundation in Data Structures, Algorithms, Object-Oriented Programming (Java, C++), and
+                Relational Database Systems.</li>
+              <li>Served as Team Leader for multiple college engineering software projects, managing task delegation and
+                delivering milestones on schedule.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4. SSC -->
+        <div class="timeline-item reveal">
+          <div class="timeline-node"></div>
+          <div class="timeline-card">
+            <div class="timeline-badge-row">
+              <span class="timeline-period">August 2013 – March 2023</span>
+              <span class="timeline-type-tag">Schooling</span>
+            </div>
+            <h3 class="timeline-role">Secondary School Certificate (SSE)</h3>
+            <div class="timeline-institution">Rajarshi Chhatrapati Shahu Public School • Bhogawati, Maharashtra</div>
+            <ul class="timeline-points">
+              <li>Strong academic background with distinction in Mathematics and Science.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ACHIEVEMENTS & CERTIFICATIONS SECTION
+       ========================================================================== -->
+  <section class="achievements-section" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="8" r="7"></circle>
+            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+          </svg>
+          <span>Milestones</span>
+        </div>
+        <h2 class="section-title">Certifications & Achievements</h2>
+        <p class="section-subtitle">Recognitions validating technical depth, cloud capability, and leadership.</p>
+      </div>
+
+      <div class="achievements-grid">
+        <!-- Card 1: 7 LPA Placement -->
+        <div class="achievement-card reveal">
+          <div class="achievement-top">
+            <div class="achievement-icon-wrap">🎯</div>
+            <div>
+              <h3 class="achievement-title">7 LPA Campus Placement</h3>
+              <div class="achievement-issuer">On-Campus Recruitment</div>
+            </div>
+          </div>
+          <p class="achievement-desc">
+            Secured a competitive <strong>7 LPA job offer</strong> during campus placement drives, clearing rigorous
+            multi-round technical assessments in coding, algorithms, ML problem solving, and behavioral interviews.
+          </p>
+        </div>
+
+        <!-- Card 2: AWS Certified Cloud Practitioner -->
+        <div class="achievement-card reveal">
+          <div class="achievement-top">
+            <div class="achievement-icon-wrap">☁️</div>
+            <div>
+              <h3 class="achievement-title">AWS Certified Cloud Practitioner</h3>
+              <div class="achievement-issuer">Amazon Web Services (AWS)</div>
+            </div>
+          </div>
+          <p class="achievement-desc">
+            Validated foundational proficiency in AWS cloud architecture, security, compliance, compute models, storage
+            services (S3/EBS), and serverless cloud deployment patterns.
+          </p>
+        </div>
+
+        <!-- Card 3: Engineering Team Leadership -->
+        <div class="achievement-card reveal">
+          <div class="achievement-top">
+            <div class="achievement-icon-wrap">👑</div>
+            <div>
+              <h3 class="achievement-title">Project Team Leadership</h3>
+              <div class="achievement-issuer">Academic & Technical Lead</div>
+            </div>
+          </div>
+          <p class="achievement-desc">
+            Served as Team Lead across multiple high-stakes engineering software projects, coordinating sprint plans,
+            task delegation, technical code reviews, and delivering all milestones ahead of deadlines.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT & CONNECT SECTION
+       ========================================================================== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <span>Get in Touch</span>
+        </div>
+        <h2 class="section-title">Let's Build Something Intelligent Together</h2>
+        <p class="section-subtitle">Interested in collaborating on AI/ML projects, discussing research, or exploring
+          career opportunities? Reach out directly.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Direct Contact Information -->
+        <div class="contact-info-panel reveal">
+          <p style="font-size: 1.05rem; line-height: 1.8;">
+            I am always open to discussing cutting-edge machine learning roles, computer vision research, or full-stack
+            AI development. Feel free to copy my contact details or send a direct note.
+          </p>
+
+          <div class="contact-direct-cards">
+            <!-- Email -->
+            <div class="contact-item-card">
+              <div class="contact-item-left">
+                <div class="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-item-label">Email</div>
+                  <div class="contact-item-val">jubers.0531@gmail.com</div>
+                </div>
+              </div>
+              <button class="copy-btn" data-copy-text="jubers.0531@gmail.com">Copy</button>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-item-card">
+              <div class="contact-item-left">
+                <div class="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-item-label">Phone</div>
+                  <div class="contact-item-val">+91 9022500531</div>
+                </div>
+              </div>
+              <button class="copy-btn" data-copy-text="+919022500531">Copy</button>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="contact-item-card">
+              <div class="contact-item-left">
+                <div class="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-item-label">LinkedIn</div>
+                  <div class="contact-item-val">linkedin.com/in/jubers</div>
+                </div>
+              </div>
+              <a href="https://linkedin.com/in/jubers" target="_blank" class="copy-btn" style="text-align:center;">Open
+                ↗</a>
+            </div>
+
+            <!-- GitHub -->
+            <div class="contact-item-card">
+              <div class="contact-item-left">
+                <div class="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                    </path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-item-label">GitHub</div>
+                  <div class="contact-item-val">github.com/jubers-AI</div>
+                </div>
+              </div>
+              <a href="https://github.com/jubers-AI" target="_blank" class="copy-btn" style="text-align:center;">Open
+                ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact Message Form -->
+        <div class="contact-form-card reveal">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="form-name" class="form-label">Your Name</label>
+              <input type="text" id="form-name" class="form-input" placeholder="e.g. Alex Morgan" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-email" class="form-label">Your Email</label>
+              <input type="email" id="form-email" class="form-input" placeholder="e.g. alex@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" class="form-label">Message</label>
+              <textarea id="form-message" class="form-textarea"
+                placeholder="Describe your project, role, or collaboration idea..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          Juber Shaikh <span class="code-font" style="color:var(--accent-blue); font-size:0.9rem;">// AI & ML
+            Engineer</span>
+        </div>
+
+        <div class="footer-socials">
+          <a href="https://github.com/jubers-AI" target="_blank" class="btn-icon" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+              </path>
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/jubers" target="_blank" class="btn-icon" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="mailto:jubers.0531@gmail.com" class="btn-icon" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Juber Shaikh. Designed & Engineered with precision for AI & Machine Learning.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       PROJECT DEEP-DIVE MODAL
+       ========================================================================== -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-content">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Modal">✕</button>
+      <span class="project-category-badge" id="modal-category"
+        style="position:static; margin-bottom:12px; display:inline-block;">Category</span>
+      <h2 id="modal-title" style="font-size: 1.5rem; margin-bottom: 6px;">Project Title</h2>
+      <div id="modal-subtitle" class="code-font"
+        style="color: var(--accent-blue); font-size: 0.85rem; margin-bottom: 20px;">Tech Stack</div>
+
+      <div style="margin-bottom: 20px;">
+        <h4 style="font-size: 1.05rem; margin-bottom: 8px;">System Overview</h4>
+        <p id="modal-overview" style="line-height: 1.7;"></p>
+      </div>
+
+      <div style="margin-bottom: 20px;">
+        <h4 style="font-size: 1.05rem; margin-bottom: 8px;">Key Architectural Highlights</h4>
+        <ul id="modal-arch-list" class="timeline-points"></ul>
+      </div>
+
+      <div style="margin-bottom: 24px;">
+        <h4 style="font-size: 1.05rem; margin-bottom: 8px;">Performance & Outcomes</h4>
+        <ul id="modal-outcomes-list" class="timeline-points"></ul>
+      </div>
+
+      <div style="display:flex; gap:12px;">
+        <a href="#" id="modal-github-link" target="_blank" class="btn btn-primary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+            </path>
+          </svg>
+          <span>View on GitHub</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/canvas.js"></script>
+  <script src="assets/js/demo.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "juber-shaikh-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of Juber Shaikh — AI & Machine Learning Engineer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve .",
+    "dev": "npx -y live-server --port=3000 --entry-file=index.html",
+    "serve": "npx -y serve -l 5000 ."
+  },
+  "keywords": [
+    "portfolio",
+    "ai",
+    "machine-learning",
+    "computer-vision",
+    "deep-learning",
+    "fastapi",
+    "flutter",
+    "explainable-ai"
+  ],
+  "author": "Juber Shaikh <jubers.0531@gmail.com>",
+  "license": "MIT"
+}
